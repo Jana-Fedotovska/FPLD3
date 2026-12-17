@@ -1,0 +1,17 @@
+# Scala CLI
+.scala-build/
+.bsp/
+
+# Metals
+.metals/
+
+# VS Code
+.vscode/
+
+# Compiled files
+target/
+*.class
+
+# System files
+.DS_Store
+Thumbs.db
