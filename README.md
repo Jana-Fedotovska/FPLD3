@@ -11,10 +11,10 @@ Laboratorijas darbā izpildīti 6 uzdevumi par Scala labajām praksēm un idiom�
 5. Skaitļa zīmes noteikšana ar `match`.
 6. Asinhroni aprēķini, izmantojot `Future`.
 
-## Palaišana
-
-Nepieciešams instalēts Scala CLI. Atver projekta mapi VS Code un terminālī izpildi komandu:
+Palaišana
+Nepieciešams instalēts JDK un Scala 2.13. Atver projekta mapi VS Code un terminālī izpildi:
 
 ```bash
-scala-cli run main.scala --scala 2.13
+scalac main.scala
+scala Main
 ```
